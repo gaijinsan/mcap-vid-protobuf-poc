@@ -1,0 +1,4 @@
+.python-version
+*.mcap
+*.mp4
+__pycache__
